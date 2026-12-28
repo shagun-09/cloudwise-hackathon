@@ -3,7 +3,7 @@
 ## 1. Project Overview
 
 **Project Name:** CloudWise  
-**Student:** Shashank Gangwar  
+**Student:** Shagun Singh  
 **University Roll Number:** 2500320101054  
 **Section:** CSE 3  
 **Course:** Fundamental Cloud Computing (25VA302)  
@@ -297,7 +297,7 @@ docs/cloudwise-architecture.png
 
 ## 8. Declaration
 
-I, Shashank Gangwar, university roll number 2500320101054,
+I, Shagun Singh, university roll number 2500320101054,
 declare that this project was developed as my individual
 submission for ABES Cloud Hackathon 2026.
 

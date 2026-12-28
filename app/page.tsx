@@ -158,7 +158,7 @@ async function saveScenario() {
             Smart Cloud Service & Cost Advisor
           </p>
           <p className="mt-2 text-sm text-indigo-300">
-            ABES Cloud Hackathon 2026 | Shashank Gangwar
+            ABES Cloud Hackathon 2026 | Shagun Singh
           </p>
         </div>
       </header>
