@@ -4,7 +4,7 @@
 
 **Project Name:** CloudWise  
 **Student:** Shagun Singh  
-**University Roll Number:** 2500320101054  
+**University Roll Number:** : 2503201001048  
 **Section:** CSE 3  
 **Course:** Fundamental Cloud Computing (25VA302)  
 **Hackathon:** ABES Cloud Hackathon 2026  
@@ -224,7 +224,7 @@ Returns deployment metadata.
 Example response:
 
 {
-  "roll_no": "2500320101054",
+  "roll_no": "Shagun Singh",
   "problem": 2,
   "commit": "deployed-git-commit",
   "status": "healthy"
@@ -297,7 +297,7 @@ docs/cloudwise-architecture.png
 
 ## 8. Declaration
 
-I, Shagun Singh, university roll number 2500320101054,
+I, Shagun Singh, university roll number : 2503201001048,
 declare that this project was developed as my individual
 submission for ABES Cloud Hackathon 2026.
 
@@ -318,10 +318,9 @@ The project was tested and deployed using my own accounts.
 
 ### Student Details
 
-Name: Shashank Gangwar
+Name: Shagun Singh
 
-Roll Number: 2500320101054
-
+Roll Number:2503201001048
 Section: CSE 3
 
 Problem: 2 - CloudWise
